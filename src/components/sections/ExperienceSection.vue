@@ -111,6 +111,9 @@ import { experience } from '../../data/content.js'
 }
 
 @media (max-width: 900px) {
-  .exp-card { grid-template-columns: 1fr; gap: 12px; }
+  .exp-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
 }
 </style>

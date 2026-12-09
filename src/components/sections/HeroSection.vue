@@ -19,7 +19,7 @@
         </div>
       </div>
       <div class="hero-portrait">
-        <div class="hero-portrait-inner">ЛА</div>
+        <img src="../../assets/hero-2.jpeg" alt="Лилия Аникина" class="hero-portrait-img" />
       </div>
     </div>
   </section>
@@ -170,20 +170,12 @@ h1 {
   overflow: hidden;
 }
 
-.hero-portrait-inner {
-  font-family: 'Caveat', cursive;
-  font-size: 56px;
-  font-weight: 700;
-  color: rgba(139, 111, 78, 0.15);
-}
-
-.hero-portrait::before {
-  content: '🍂';
-  position: absolute;
-  top: 12px;
-  right: 16px;
-  font-size: 20px;
-  opacity: 0.4;
+.hero-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+  filter: sepia(0.4) saturate(0.8);
 }
 
 @media (max-width: 900px) {

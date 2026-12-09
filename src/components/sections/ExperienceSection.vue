@@ -7,8 +7,8 @@
       <div v-for="job in experience" :key="job.company" class="exp-card">
         <div class="exp-date">{{ job.date }}</div>
         <div class="exp-content">
-          <h3>Frontend Developer</h3>
-          <div class="exp-company">{{ job.company }}</div>
+          <h3>{{ job.company.split(' · ')[0] }}</h3>
+          <div v-if="job.company.split(' · ')[1]" class="exp-company">{{ job.company.split(' · ').slice(1).join(' · ') }}</div>
           <ul class="exp-desc">
             <li v-for="(item, index) in job.description" :key="index">{{ item }}</li>
           </ul>

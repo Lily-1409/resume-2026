@@ -16,7 +16,7 @@ const leafPalette = [
   '#c4a87a', '#d4956b', '#c9885a', '#b8a070', '#8b9e6e', '#a3b58a'
 ]
 
-const NUM_LEAVES = 150
+const NUM_LEAVES = 80
 
 export function useLeafParallax() {
   let canvas: HTMLCanvasElement | null = null

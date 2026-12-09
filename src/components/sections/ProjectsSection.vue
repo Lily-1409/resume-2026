@@ -12,6 +12,7 @@
         :title="project.title"
         :description="project.description"
         :techs="project.techs"
+        :link="project.link"
       />
     </div>
   </section>

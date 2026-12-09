@@ -10,6 +10,9 @@
       <div class="project-tech">
         <span v-for="tech in techs" :key="tech" class="tech-pill">{{ tech }}</span>
       </div>
+      <a v-if="link" :href="link" target="_blank" class="project-btn">
+        Смотреть сайт →
+      </a>
     </div>
   </div>
 </template>
@@ -20,7 +23,8 @@ defineProps({
   tag: String,
   title: String,
   description: String,
-  techs: Array
+  techs: Array,
+  link: String
 })
 </script>
 
@@ -110,5 +114,25 @@ p {
 .project-card:hover .tech-pill {
   border-color: rgba(196, 125, 90, 0.25);
   color: var(--text);
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 8px 20px;
+  background: transparent;
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.project-btn:hover {
+  background-color: var(--accent);
+  color: #fff;
 }
 </style>

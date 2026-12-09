@@ -32,14 +32,32 @@ export const projects = [
     tag: 'E-commerce',
     title: 'Интернет-магазин milnali',
     description: 'E-commerce платформа с каталогом товаров, фильтрацией, корзиной, системой избранного и интеграцией с платёжными сервисами.',
-    techs: ['Nuxt 2', 'Pug', 'Stylus']
+    techs: ['Nuxt 2', 'Pug', 'Stylus'],
+    link: 'https://milnali.ru/'
+  },
+  {
+    label: 'Banking Cards',
+    tag: 'Финтех',
+    title: 'EasyCards',
+    description: 'Корпоративный лендинг для разработки и продажи банковских карточных продуктов. Каталог с фильтрацией, модификациями и динамическим расчётом стоимости.',
+    techs: ['Pug', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
+    link: 'https://easycrds.ru/'
+  },
+  {
+    label: 'AI Product',
+    tag: 'AI-продукт',
+    title: 'Omori',
+    description: 'Адаптивный лендинг для платформы бизнес-аналитики. Интерактивный слайдер, анимированный переключатель карточек, деплой на GitHub Pages.',
+    techs: ['Twig', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
+    link: 'https://omori.ai/'
   },
   {
     label: 'Corporate Site',
     tag: 'Корпоративный',
     title: 'Лендинг Strikt',
     description: 'Масштабный многостраничный сайт на 80+ страниц с модульной компонентной архитектурой и автоматизированной сборкой.',
-    techs: ['Gulp', 'Twig', 'SCSS']
+    techs: ['Gulp', 'Twig', 'SCSS'],
+    link: 'https://strikt.ai/'
   },
   {
     label: 'API Integration',
@@ -52,7 +70,7 @@ export const projects = [
 
 export const experience = [
   {
-    date: '2023 — н.в.',
+    date: 'январь — декабрь 2026',
     company: 'Крупное медиа — сайт конференций',
     description: [
       'Вёрстка ключевых разделов с нуля по макетам (pixel-perfect, адаптив)',
@@ -62,7 +80,27 @@ export const experience = [
     ]
   },
   {
-    date: '2022 — 2023',
+    date: 'май — июль 2024',
+    company: 'EasyCards — банковские карты',
+    description: [
+      'Разработка адаптивного лендинга: верстка на Pug/SCSS, JavaScript-интерактивность',
+      'Каталог с фильтрами и модификациями, динамический расчёт стоимости',
+      'Модальные формы заявок, валидация и отправка данных в Telegram',
+      'Настройка сборки и разработки с помощью Gulp и Webpack'
+    ]
+  },
+  {
+    date: 'сентябрь 2023',
+    company: 'Omori — AI-продукт для бизнес-аналитиков',
+    description: [
+      'Разработка адаптивного лендинга на Twig, SCSS и JavaScript',
+      'Реализация интерактивного слайдера и анимированного переключателя карточек на нативном JavaScript',
+      'Настройка сборки с помощью Gulp и Webpack, оптимизация ресурсов',
+      'Деплой на GitHub Pages'
+    ]
+  },
+  {
+    date: 'февраль 2025 — декабрь 2025',
     company: 'milnali — интернет-магазин',
     description: [
       'UI и компоненты: разработка попапов (акции, подтверждение email), табов, страниц избранного и блога с динамическим рендерингом из API. Редизайн страницы товара (Swiper, выбор цветов/размеров), миграция шрифтов и цветовой схемы на CSS-переменные',

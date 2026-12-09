@@ -1,0 +1,145 @@
+// ============================================
+// Глобальные стили для резюме
+// ============================================
+
+// ===== Переменные =====
+:root {
+  --bg: #f5efe6;
+  --bg-warm: #faf6f0;
+  --bg-card: #fffaf4;
+  --bg-card-hover: #fff7ed;
+  --trunk: #8b6f4e;
+  --trunk-dark: #6b5340;
+  --branch: #a0845c;
+  --branch-light: #c4a87a;
+  --leaf: #9caf88;
+  --leaf-dark: #7a9466;
+  --accent: #c47d5a;
+  --accent-warm: #d4956b;
+  --text: #4a3728;
+  --text-secondary: #7a6552;
+  --text-muted: #a89580;
+  --border: rgba(139, 111, 78, 0.15);
+  --border-hover: rgba(139, 111, 78, 0.3);
+  --shadow: rgba(74, 55, 40, 0.08);
+  --shadow-hover: rgba(74, 55, 40, 0.15);
+  --radius: 16px;
+  --radius-sm: 12px;
+}
+
+// ===== Сброс =====
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+// ===== Текстура бумаги =====
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.4;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+}
+
+// ===== Тёплый градиент сверху =====
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60vh;
+  background: linear-gradient(180deg, rgba(212, 157, 107, 0.12) 0%, rgba(245, 239, 230, 0) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+// ===== Типографика =====
+h1, h2, h3 {
+  font-family: 'Lora', Georgia, serif;
+  color: var(--text);
+}
+
+.handwritten {
+  font-family: 'Caveat', cursive;
+}
+
+// ===== Layout =====
+.page-wrapper {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+// ===== Секции (общие классы) =====
+.section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.section-label {
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  max-width: 50ch;
+  margin-bottom: 48px;
+}
+
+// ===== Scroll Reveal =====
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+// ===== Responsive =====
+@media (max-width: 900px) {
+  .main-content { padding: 0 24px; }
+}
+
+@media (max-width: 600px) {
+  .main-content { padding: 0 20px; }
+}

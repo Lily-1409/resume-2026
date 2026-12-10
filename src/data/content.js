@@ -28,20 +28,19 @@ export const projects = [
     techs: ['Nuxt 3', 'TypeScript', 'OpenAPI']
   },
   {
+    label: 'Reputation Monitoring',
+    tag: 'Дашборд',
+    title: 'Мониторинг репутации маркетплейсов',
+    description: 'AI-платформа для мониторинга репутации брендов: сбор данных из СМИ, Telegram, соцсетей, ML-классификация, LLM-анализ, дэшборд с алертами.',
+    techs: ['Vue 3', 'TypeScript', 'Pinia', 'Chart.js', 'vue-router', 'Vite', 'OpenAPI-генерация', 'FSD-архитектура']
+  },
+  {
     label: 'E-commerce',
     tag: 'SSR',
     title: 'Интернет-магазин milnali',
     description: 'E-commerce платформа с каталогом товаров, фильтрацией, корзиной, системой избранного и интеграцией с платёжными сервисами.',
     techs: ['Nuxt 2', 'Pug', 'Stylus'],
     link: 'https://milnali.ru/'
-  },
-  {
-    label: 'Banking Cards',
-    tag: 'Лендинг',
-    title: 'EasyCards',
-    description: 'Корпоративный лендинг для разработки и продажи банковских карточных продуктов. Каталог с фильтрацией, модификациями и динамическим расчётом стоимости.',
-    techs: ['Pug', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
-    link: 'https://easycrds.ru/'
   },
   {
     label: 'Corporate Site',
@@ -52,19 +51,20 @@ export const projects = [
     link: 'https://strikt.ai/'
   },
   {
+    label: 'Banking Cards',
+    tag: 'Лендинг',
+    title: 'Easycrds',
+    description: 'Корпоративный лендинг для разработки и продажи банковских карточных продуктов. Каталог с фильтрацией, модификациями и динамическим расчётом стоимости.',
+    techs: ['Pug', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
+    link: 'https://easycrds.ru/'
+  },
+  {
     label: 'AI Product',
     tag: 'Лендинг',
     title: 'Omori',
     description: 'Адаптивный лендинг для платформы бизнес-аналитики. Интерактивный слайдер, анимированный переключатель карточек, деплой на GitHub Pages.',
     techs: ['Twig', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
     link: 'https://omori.ai/'
-  },
-  {
-    label: 'Reputation Monitoring',
-    tag: 'Дашборд',
-    title: 'Мониторинг репутации маркетплейсов',
-    description: 'AI-платформа для мониторинга репутации брендов: сбор данных из СМИ, Telegram, соцсетей, ML-классификация, LLM-анализ, дэшборд с алертами.',
-    techs: ['Vue 3', 'TypeScript', 'Pinia', 'Chart.js', 'vue-router', 'Vite', 'OpenAPI-генерация', 'FSD-архитектура']
   }
 ]
 
@@ -99,7 +99,7 @@ export const experience = [
   },
   {
     date: 'май — июль 2024',
-    company: 'EasyCards · Лендинг · Оформление банковских карт',
+    company: 'Easycrds · Лендинг · Оформление банковских карт',
     description: [
       'Разработка адаптивного лендинга: верстка на Pug/SCSS, JavaScript-интерактивность',
       'Каталог с фильтрами и модификациями, динамический расчёт стоимости',

@@ -22,14 +22,14 @@ export const techStack = [
 export const projects = [
   {
     label: 'Conference Platform',
-    tag: 'Медиа',
+    tag: 'SSR',
     title: 'Платформа конференций',
     description: 'Полнофункциональный сайт для управления конференциями: программа, спикеры, регистрация, личные кабинеты участников.',
     techs: ['Nuxt 3', 'TypeScript', 'OpenAPI']
   },
   {
     label: 'E-commerce',
-    tag: 'E-commerce',
+    tag: 'SSR',
     title: 'Интернет-магазин milnali',
     description: 'E-commerce платформа с каталогом товаров, фильтрацией, корзиной, системой избранного и интеграцией с платёжными сервисами.',
     techs: ['Nuxt 2', 'Pug', 'Stylus'],
@@ -37,41 +37,34 @@ export const projects = [
   },
   {
     label: 'Banking Cards',
-    tag: 'Финтех',
+    tag: 'Лендинг',
     title: 'EasyCards',
     description: 'Корпоративный лендинг для разработки и продажи банковских карточных продуктов. Каталог с фильтрацией, модификациями и динамическим расчётом стоимости.',
     techs: ['Pug', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
     link: 'https://easycrds.ru/'
   },
   {
-    label: 'AI Product',
-    tag: 'AI-продукт',
-    title: 'Omori',
-    description: 'Адаптивный лендинг для платформы бизнес-аналитики. Интерактивный слайдер, анимированный переключатель карточек, деплой на GitHub Pages.',
-    techs: ['Twig', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
-    link: 'https://omori.ai/'
-  },
-  {
     label: 'Corporate Site',
-    tag: 'Корпоративный',
+    tag: 'Лендинг',
     title: 'Лендинг Strikt',
     description: 'Масштабный многостраничный сайт на 80+ страниц с модульной компонентной архитектурой и автоматизированной сборкой.',
     techs: ['Gulp', 'Twig', 'SCSS'],
     link: 'https://strikt.ai/'
   },
   {
+    label: 'AI Product',
+    tag: 'Лендинг',
+    title: 'Omori',
+    description: 'Адаптивный лендинг для платформы бизнес-аналитики. Интерактивный слайдер, анимированный переключатель карточек, деплой на GitHub Pages.',
+    techs: ['Twig', 'SCSS', 'JavaScript', 'Gulp', 'Webpack'],
+    link: 'https://omori.ai/'
+  },
+  {
     label: 'Reputation Monitoring',
-    tag: 'AI-аналитика',
+    tag: 'Дашборд',
     title: 'Мониторинг репутации маркетплейсов',
     description: 'AI-платформа для мониторинга репутации брендов: сбор данных из СМИ, Telegram, соцсетей, ML-классификация, LLM-анализ, дэшборд с алертами.',
     techs: ['Vue 3', 'TypeScript', 'Pinia', 'Chart.js', 'vue-router', 'Vite', 'OpenAPI-генерация', 'FSD-архитектура']
-  },
-  {
-    label: 'API Integration',
-    tag: 'Инфраструктура',
-    title: 'API-интеграции',
-    description: 'Интеграция с REST API через OpenAPI-контракты, автогенерация типов, работа с Django (DRF) backend.',
-    techs: ['REST API', 'OpenAPI', 'TypeScript']
   }
 ]
 
@@ -115,16 +108,6 @@ export const experience = [
     ]
   },
   {
-    date: 'сентябрь 2023 — февраль 2024',
-    company: 'Omori · Лендинг · AI для бизнес-аналитиков',
-    description: [
-      'Разработка адаптивного лендинга на Twig, SCSS и JavaScript',
-      'Реализация интерактивного слайдера и анимированного переключателя карточек на нативном JavaScript',
-      'Настройка сборки с помощью Gulp и Webpack, оптимизация ресурсов',
-      'Деплой на GitHub Pages'
-    ]
-  },
-  {
     date: '2024, 2025',
     company: 'Strikt · Лендинг · Корпоративный сайт',
     description: [
@@ -133,6 +116,16 @@ export const experience = [
       'Компонентный подход: вынос повторяющихся секций в переиспользуемые компоненты для ускорения разработки',
       'Интеграция форм: обеспечение полного цикла работы форм обратной связи (от валидации на клиенте до успешной отправки на сервер) и передача целей в Яндекс.Метрику',
       'SEO и оптимизация: внедрение микроразметки Schema.org, настройка OpenGraph, robots.txt, canonical; оптимизация изображений'
+    ]
+  },
+  {
+    date: 'сентябрь 2023 — февраль 2024',
+    company: 'Omori · Лендинг · AI для бизнес-аналитиков',
+    description: [
+      'Разработка адаптивного лендинга на Twig, SCSS и JavaScript',
+      'Реализация интерактивного слайдера и анимированного переключателя карточек на нативном JavaScript',
+      'Настройка сборки с помощью Gulp и Webpack, оптимизация ресурсов',
+      'Деплой на GitHub Pages'
     ]
   }
 ]

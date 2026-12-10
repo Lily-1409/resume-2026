@@ -63,7 +63,7 @@ export const projects = [
     label: 'Reputation Monitoring',
     tag: 'AI-аналитика',
     title: 'Мониторинг репутации маркетплейсов',
-    description: 'AI-платформа для мониторинга репутации брендов: сбор 1,4 млн сообщений/сутки из СМИ, Telegram, соцсетей, ML-классификация, LLM-анализ, дэшборд с алертами.',
+    description: 'AI-платформа для мониторинга репутации брендов: сбор данных из СМИ, Telegram, соцсетей, ML-классификация, LLM-анализ, дэшборд с алертами.',
     techs: ['Vue 3', 'TypeScript', 'Pinia', 'Chart.js', 'vue-router', 'Vite', 'OpenAPI-генерация', 'FSD-архитектура']
   },
   {

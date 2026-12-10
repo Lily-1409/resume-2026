@@ -2,7 +2,6 @@
   <section class="section" id="experience">
     <div class="section-label">мой путь 🌱</div>
     <h2 class="section-title">Профессиональный опыт</h2>
-    <p class="section-subtitle">3+ года в frontend-разработке</p>
     <div class="exp-list">
       <div v-for="job in experience" :key="job.company" class="exp-card">
         <div class="exp-date">{{ job.date }}</div>

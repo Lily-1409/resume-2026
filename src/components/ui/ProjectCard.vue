@@ -10,7 +10,7 @@
       <div class="project-tech">
         <span v-for="tech in techs" :key="tech" class="tech-pill">{{ tech }}</span>
       </div>
-      <a v-if="link" :href="link" target="_blank" class="project-btn">
+      <a v-if="link" :href="link" target="_blank" rel="noopener noreferrer" class="project-btn">
         Смотреть сайт →
       </a>
     </div>

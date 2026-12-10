@@ -8,6 +8,7 @@
         <a href="#projects" class="nav-link">Проекты</a>
         <a href="#experience" class="nav-link">Опыт</a>
         <a href="#contact" class="nav-link">Контакты</a>
+        <a href="/Аникина Лилия.pdf" download class="nav-download">Скачать резюме</a>
       </div>
     </div>
   </nav>
@@ -76,6 +77,25 @@
   color: var(--text);
   background: rgba(196, 125, 90, 0.12);
   border: 1px solid rgba(196, 125, 90, 0.2);
+}
+
+.nav-download {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: 24px;
+  background: var(--accent);
+  transition: all 0.3s ease;
+  margin-left: 8px;
+}
+
+.nav-download:hover {
+  background: var(--accent-hover, rgba(196, 125, 90, 1));
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(196, 125, 90, 0.3);
 }
 
 @media (max-width: 600px) {

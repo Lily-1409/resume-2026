@@ -10,8 +10,9 @@
           Лилия<br>
           <span class="name-accent">Аникина</span>
         </h1>
+        <h2 class="hero-subtitle">Frontend-разработчик</h2>
         <p class="hero-desc">
-          Frontend-разработчик. Пишу на Vue и Nuxt, подключаю API, собираю интерфейсы. Люблю момент, когда из макета и набора компонентов получается что-то, что реально работает — с состояниями, адаптивом и данными, а не просто статичная картинка.
+          Пишу на Vue и Nuxt, подключаю API, собираю интерфейсы. Люблю момент, когда из макета и набора компонентов получается что-то, что реально работает — с состояниями, адаптивом и данными, а не просто статичная картинка.
         </p>
         <div class="hero-buttons">
           <a href="#contact" class="btn-primary">Написать мне</a>
@@ -19,13 +20,14 @@
         </div>
       </div>
       <div class="hero-portrait">
-        <img src="../../assets/hero-2.jpeg" alt="Лилия Аникина" class="hero-portrait-img" />
+        <img :src="heroImage" alt="Лилия Аникина" class="hero-portrait-img" />
       </div>
     </div>
   </section>
 </template>
 
 <script setup>
+import heroImage from '../../assets/hero-2.jpeg'
 </script>
 
 <style scoped>
@@ -94,6 +96,14 @@ h1 {
   background: var(--accent-warm);
   border-radius: 2px;
   opacity: 0.4;
+}
+
+.hero-subtitle {
+  font-family: 'Caveat', cursive;
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 16px;
 }
 
 .hero-desc {

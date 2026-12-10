@@ -1,6 +1,6 @@
 <template>
   <footer class="footer">
-    <p>© 2025 Лилия Аникина · сделано с теплотой 🍂</p>
+    <p>© {{ new Date().getFullYear() }} Лилия Аникина · сделано с теплотой 🍂</p>
   </footer>
 </template>
 

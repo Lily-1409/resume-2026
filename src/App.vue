@@ -17,10 +17,10 @@ onUnmounted(() => destroy())
 </script>
 
 <template>
-  <canvas id="leaf-canvas" class="leaf-canvas"></canvas>
+  <canvas id="leaf-canvas" class="leaf-canvas" aria-hidden="true"></canvas>
 
   <!-- SVG Torn Paper Filter -->
-  <svg style="position: absolute; width: 0; height: 0;">
+  <svg style="position: absolute; width: 0; height: 0;" aria-hidden="true">
     <defs>
       <filter id="torn-filter-realistic">
         <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />

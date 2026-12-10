@@ -8,7 +8,7 @@
         <a href="#projects" class="nav-link">Проекты</a>
         <a href="#experience" class="nav-link">Опыт</a>
         <a href="#contact" class="nav-link">Контакты</a>
-        <a href="/Аникина Лилия.pdf" download class="nav-download">Скачать резюме</a>
+        <a href="/anikina-liliya.pdf" download class="nav-download">Скачать резюме</a>
       </div>
     </div>
   </nav>

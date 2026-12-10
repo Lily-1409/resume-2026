@@ -115,7 +115,7 @@ export const experience = [
     ]
   },
   {
-    date: 'сентябрь 2023',
+    date: 'сентябрь 2023 — февраль 2024',
     company: 'Omori · Лендинг · AI для бизнес-аналитиков',
     description: [
       'Разработка адаптивного лендинга на Twig, SCSS и JavaScript',
@@ -125,7 +125,7 @@ export const experience = [
     ]
   },
   {
-    date: '2021 — 2022',
+    date: '2024, 2025',
     company: 'Strikt · Лендинг · Корпоративный сайт',
     description: [
       'Вёрстка: разработка лендингов (главная, pr-tech, ai-agents, RAG) по макетам Figma с адаптивом',

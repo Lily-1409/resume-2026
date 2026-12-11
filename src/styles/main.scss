@@ -108,6 +108,10 @@ h1, h2, h3 {
   font-family: 'Caveat', cursive;
 }
 
+body.no-scroll {
+  overflow: hidden;
+}
+
 // ===== Layout =====
 .page-wrapper {
   position: relative;

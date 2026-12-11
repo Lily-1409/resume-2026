@@ -73,18 +73,11 @@ function closeMenu() {
 }
 
 function lockScroll() {
-  const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth
-  document.body.style.overflow = 'hidden'
-  if (scrollbarWidth > 0) {
-    document.body.style.paddingRight = `${scrollbarWidth}px`
-  }
-  document.documentElement.style.overflowX = 'hidden'
+  document.body.classList.add('no-scroll')
 }
 
 function unlockScroll() {
-  document.body.style.overflow = ''
-  document.body.style.paddingRight = ''
-  document.documentElement.style.overflowX = ''
+  document.body.classList.remove('no-scroll')
 }
 
 watch(menuOpen, async (open) => {

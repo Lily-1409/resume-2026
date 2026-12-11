@@ -1,5 +1,5 @@
 <template>
-  <section class="hero section" id="hero">
+  <section id="hero" class="hero section">
     <div class="hero-inner">
       <div class="hero-content">
         <div class="hero-badge">

@@ -5,7 +5,11 @@
     <p class="section-subtitle">Три направления, в которых я чувствую себя уверенно</p>
     <div class="cap-grid cap-grid--realistic-torn">
       <div v-for="cap in capabilities" :key="cap.title" class="cap-card cap-card--realistic-torn">
-        <div class="cap-icon" v-html="cap.icon"></div>
+        <div class="cap-icon">
+          <svg v-if="cap.title === 'Современный стек'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>
+          <svg v-else-if="cap.title === 'Адаптивная вёрстка'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
         <h3>{{ cap.title }}</h3>
         <p>{{ cap.description }}</p>
       </div>
@@ -17,18 +21,15 @@
 const capabilities = [
   {
     title: 'Современный стек',
-    description: 'Nuxt 3, TypeScript, Vue 3 Composition API. Работаю с OpenAPI-контрактами и автогенерацией типов.',
-    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>'
+    description: 'Nuxt 3, TypeScript, Vue 3 Composition API. Работаю с OpenAPI-контрактами и автогенерацией типов.'
   },
   {
     title: 'Адаптивная вёрстка',
-    description: 'Pixel-perfect вёрстка по макетам Figma. Mobile-first подход, кроссбраузерная совместимость.',
-    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>'
+    description: 'Pixel-perfect вёрстка по макетам Figma. Mobile-first подход, кроссбраузерная совместимость.'
   },
   {
     title: 'Командная работа',
-    description: 'Опыт работы в Scrum-команде: Jira, merge requests, code review. Взаимодействие с дизайнерами.',
-    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>'
+    description: 'Опыт работы в Scrum-команде: Jira, merge requests, code review. Взаимодействие с дизайнерами.'
   }
 ]
 </script>

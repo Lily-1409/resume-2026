@@ -8,7 +8,7 @@
       <h3>{{ title }}</h3>
       <p>{{ description }}</p>
       <div class="project-tech">
-        <span v-for="tech in techs" :key="tech" class="tech-pill">{{ tech }}</span>
+        <BaseTag v-for="tech in techs" :key="tech">{{ tech }}</BaseTag>
       </div>
       <a v-if="link" :href="link" target="_blank" rel="noopener noreferrer" class="project-btn">
         Смотреть сайт →
@@ -18,13 +18,15 @@
 </template>
 
 <script setup>
+import BaseTag from './BaseTag.vue'
+
 defineProps({
-  label: String,
-  tag: String,
-  title: String,
-  description: String,
-  techs: Array,
-  link: String
+  label: { type: String, required: true },
+  tag: { type: String, required: true },
+  title: { type: String, required: true },
+  description: { type: String, required: true },
+  techs: { type: Array, required: true },
+  link: { type: String, default: undefined }
 })
 </script>
 
@@ -98,22 +100,6 @@ p {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-}
-
-.tech-pill {
-  font-size: 12px;
-  font-weight: 500;
-  padding: 5px 12px;
-  background: rgba(196, 125, 90, 0.08);
-  border: 1px solid rgba(196, 125, 90, 0.15);
-  border-radius: 20px;
-  color: var(--text-secondary);
-  transition: all 0.3s ease;
-}
-
-.project-card:hover .tech-pill {
-  border-color: rgba(196, 125, 90, 0.25);
-  color: var(--text);
 }
 
 .project-btn {

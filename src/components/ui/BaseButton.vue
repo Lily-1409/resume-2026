@@ -1,7 +1,7 @@
 <template>
-  <button class="base-button" :class="variant">
+  <component :is="href ? 'a' : 'button'" class="base-button" :class="variant" :href="href">
     <slot></slot>
-  </button>
+  </component>
 </template>
 
 <script setup>
@@ -9,6 +9,10 @@ defineProps({
   variant: {
     type: String,
     default: 'primary'
+  },
+  href: {
+    type: String,
+    default: undefined
   }
 })
 </script>

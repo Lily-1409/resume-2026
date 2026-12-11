@@ -22,7 +22,6 @@ export function useLeafParallax() {
   let canvas: HTMLCanvasElement | null = null
   let ctx: CanvasRenderingContext2D | null = null
   let seed = 77
-  let rafId: number | null = null
   let animationId: number | null = null
   const leaves: Leaf[] = []
 
@@ -95,7 +94,6 @@ export function useLeafParallax() {
 
   function drawLeaves() {
     if (!ctx || !canvas) return
-    resizeCanvas()
     const vw = window.innerWidth
     const vh = window.innerHeight
     const scrollY = window.scrollY
@@ -124,37 +122,31 @@ export function useLeafParallax() {
     }
   }
 
-  function onScroll() {
-    if (rafId) return
-    rafId = requestAnimationFrame(() => {
-      drawLeaves()
-      rafId = null
-    })
-  }
-
   function animate() {
     drawLeaves()
     animationId = requestAnimationFrame(animate)
+  }
+
+  function onResize() {
+    resizeCanvas()
+    generateLeaves()
+    drawLeaves()
   }
 
   function init() {
     canvas = document.getElementById('leaf-canvas') as HTMLCanvasElement
     if (!canvas) return
     ctx = canvas.getContext('2d')
+    resizeCanvas()
     generateLeaves()
     drawLeaves()
     animate()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', () => {
-      generateLeaves()
-      drawLeaves()
-    })
+    window.addEventListener('resize', onResize)
   }
 
   function destroy() {
-    window.removeEventListener('scroll', onScroll)
+    window.removeEventListener('resize', onResize)
     if (animationId) cancelAnimationFrame(animationId)
-    if (rafId) cancelAnimationFrame(rafId)
   }
 
   return { init, destroy }

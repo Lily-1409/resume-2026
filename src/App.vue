@@ -31,7 +31,7 @@ onUnmounted(() => destroy())
 
   <TheHeader />
   
-  <div class="page-wrapper">
+  <main class="page-wrapper">
     <div class="main-content">
       <HeroSection />
       <CapabilitiesSection />
@@ -40,8 +40,8 @@ onUnmounted(() => destroy())
       <ExperienceSection />
       <ContactSection />
     </div>
-  </div>
-  
+  </main>
+
   <TheFooter />
 </template>
 
@@ -51,7 +51,7 @@ onUnmounted(() => destroy())
   left: 0;
   top: 0;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   z-index: 0;
   pointer-events: none;
 }

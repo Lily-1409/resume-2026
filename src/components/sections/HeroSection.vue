@@ -15,12 +15,15 @@
           Пишу на Vue и Nuxt, подключаю API, собираю интерфейсы. Люблю момент, когда из макета и набора компонентов получается что-то, что реально работает — с состояниями, адаптивом и данными, а не просто статичная картинка.
         </p>
         <div class="hero-buttons">
-          <a href="#contact" class="btn-primary">Написать мне</a>
-          <a href="#projects" class="btn-secondary">Смотреть проекты →</a>
+          <BaseButton href="#contact" variant="primary">Написать мне</BaseButton>
+          <BaseButton href="#projects" variant="secondary">Смотреть проекты →</BaseButton>
         </div>
       </div>
       <div class="hero-portrait">
-        <img :src="heroImage" alt="Лилия Аникина" class="hero-portrait-img" />
+        <picture>
+          <source :srcset="heroImageWebp" type="image/webp" />
+          <img :src="heroImage" alt="Лилия Аникина" class="hero-portrait-img" />
+        </picture>
       </div>
     </div>
   </section>
@@ -28,6 +31,8 @@
 
 <script setup>
 import heroImage from '../../assets/hero-2.jpeg'
+import heroImageWebp from '../../assets/hero-2.webp'
+import BaseButton from '../ui/BaseButton.vue'
 </script>
 
 <style scoped>
@@ -118,53 +123,6 @@ h1 {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
-}
-
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 13px 28px;
-  background: var(--accent);
-  color: #fff;
-  font-family: 'Lora', serif;
-  font-size: 15px;
-  font-weight: 600;
-  border: none;
-  border-radius: 28px;
-  text-decoration: none;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 16px rgba(196, 125, 90, 0.25);
-}
-
-.btn-primary:hover {
-  background: var(--accent-warm);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(196, 125, 90, 0.3);
-}
-
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 13px 28px;
-  background: transparent;
-  border: 1.5px solid var(--border-hover);
-  color: var(--text);
-  font-family: 'Lora', serif;
-  font-size: 15px;
-  font-weight: 600;
-  border-radius: 28px;
-  text-decoration: none;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.btn-secondary:hover {
-  background: rgba(139, 111, 78, 0.06);
-  border-color: var(--trunk);
-  transform: translateY(-2px);
 }
 
 .hero-portrait {

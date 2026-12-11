@@ -9,7 +9,7 @@
           <h3>{{ job.company.split(' · ')[0] }}</h3>
           <div v-if="job.company.split(' · ')[1]" class="exp-company">{{ job.company.split(' · ').slice(1).join(' · ') }}</div>
           <ul class="exp-desc">
-            <li v-for="(item, index) in job.description" :key="index">{{ item }}</li>
+            <li v-for="item in job.description" :key="item">{{ item }}</li>
           </ul>
         </div>
       </div>

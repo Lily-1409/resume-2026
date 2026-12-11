@@ -129,9 +129,3 @@ export const experience = [
     ]
   }
 ]
-
-export const contacts = [
-  { type: 'email', value: 'your@email.com', icon: 'mail' },
-  { type: 'telegram', value: 'Telegram', icon: 'telegram' },
-  { type: 'github', value: 'GitHub', icon: 'github' }
-]

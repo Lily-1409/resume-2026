@@ -9,9 +9,11 @@
 
 <style scoped>
 .tech-pill {
-  font-size: 12px;
+  /* было: font-size: 12px; */
+  font-size: 13px;
   font-weight: 500;
-  padding: 5px 12px;
+  /* было: padding: 5px 12px; */
+  padding: 6px 12px;
   background: rgba(196, 125, 90, 0.08);
   border: 1px solid rgba(196, 125, 90, 0.15);
   border-radius: 20px;

@@ -90,10 +90,14 @@ h3 {
 }
 
 p {
-  font-size: 14px;
+  /* было: font-size: 14px; */
+  font-size: 15px;
   color: var(--text-secondary);
-  line-height: 1.7;
+  /* было: line-height: 1.7; */
+  line-height: 1.6;
+  font-weight: 400;
   margin-bottom: 16px;
+  max-width: 60ch;
 }
 
 .project-tech {

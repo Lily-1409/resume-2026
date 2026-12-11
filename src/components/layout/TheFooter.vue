@@ -17,7 +17,8 @@
 
 .footer p {
   font-family: 'Caveat', cursive;
-  font-size: 16px;
+  /* было: font-size: 16px; */
+  font-size: 18px;
   color: var(--text-muted);
 }
 </style>

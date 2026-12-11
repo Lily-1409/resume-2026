@@ -53,9 +53,11 @@ import { techStack } from '../../data/content.js'
 }
 
 .tech-tag {
-  font-size: 13px;
+  /* было: font-size: 13px; */
+  font-size: 14px;
   font-weight: 500;
-  padding: 5px 12px;
+  /* было: padding: 5px 12px; */
+  padding: 6px 14px;
   background: rgba(196, 125, 90, 0.08);
   border: 1px solid rgba(196, 125, 90, 0.15);
   border-radius: 16px;

@@ -64,8 +64,10 @@ import { experience } from '../../data/content.js'
 
 .exp-date {
   font-family: 'Caveat', cursive;
-  font-size: 17px;
+  /* было: font-size: 17px; */
+  font-size: 19px;
   font-weight: 600;
+  line-height: 1.4;
   color: var(--accent);
   padding: 6px 14px;
   background: rgba(196, 125, 90, 0.08);
@@ -83,15 +85,20 @@ import { experience } from '../../data/content.js'
 
 .exp-company {
   font-family: 'Caveat', cursive;
-  font-size: 16px;
+  /* было: font-size: 16px; */
+  font-size: 19px;
+  line-height: 1.4;
   color: var(--accent);
   margin-bottom: 14px;
 }
 
 .exp-desc {
-  font-size: 14px;
+  /* было: font-size: 14px; */
+  font-size: 15px;
   color: var(--text-secondary);
-  line-height: 1.7;
+  /* было: line-height: 1.7; */
+  line-height: 1.6;
+  font-weight: 400;
 }
 
 .exp-desc li {

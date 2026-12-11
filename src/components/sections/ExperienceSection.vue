@@ -27,7 +27,7 @@ import { experience } from '../../data/content.js'
   flex-direction: column;
   gap: 24px;
   position: relative;
-  padding: 40px 36px;
+  padding: 20px;
   background: transparent;
 }
 
@@ -45,7 +45,7 @@ import { experience } from '../../data/content.js'
   display: grid;
   grid-template-columns: 160px 1fr;
   gap: 28px;
-  padding: 28px;
+  padding: 20px 16px;
   background: transparent;
   border: none;
   border-bottom: 1px solid var(--border);

@@ -153,5 +153,7 @@ h1 {
 
 @media (max-width: 600px) {
   h1 { font-size: 36px; }
+  .hero { padding-top: 80px; }
+  .hero-badge { margin-top: 16px; }
 }
 </style>
